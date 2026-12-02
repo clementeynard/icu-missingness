@@ -1,4 +1,4 @@
-# --- Données (licence PhysioNet restreinte : ne jamais pousser) ---
+# --- Data (restricted PhysioNet licence: never push) ---
 data/*
 !data/.gitkeep
 *.csv
@@ -17,7 +17,7 @@ env/
 # --- Jupyter ---
 .ipynb_checkpoints/
 
-# --- Éditeurs / OS ---
+# --- Editors / OS ---
 .vscode/
 .idea/
 .DS_Store
