@@ -1,0 +1,10 @@
+{
+  "n_raw": 91713,
+  "n_excluded_no_apache": 10318,
+  "mortality_excluded": 0.07511145570847064,
+  "n_cohort": 81395,
+  "n_hospitals_cohort": 134,
+  "mortality_cohort": 0.08772037594446834,
+  "n_numeric": 168,
+  "n_categorical": 8
+}
